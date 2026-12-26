@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Pukatriset — Menghubungkan TikTok</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:680px;margin:auto;padding:48px 20px">
+<h1>Pukatriset</h1><p>Terima kasih, akun TikTok Anda sedang dihubungkan ke dashboard Pukatriset.</p>
+<p id="status">Memproses izin…</p>
+<script>
+const q=new URLSearchParams(location.search);
+document.getElementById('status').textContent=q.get('code')?'Izin diterima. Anda dapat menutup halaman ini dan kembali ke dashboard.':'Tidak ada kode izin pada halaman ini.';
+</script></body></html>
